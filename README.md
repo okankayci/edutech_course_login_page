@@ -5,8 +5,8 @@ Bu proje, **EduTech** eğitim süreci kapsamında geliştirilmiş; modern tasar�
 ## 📱 Ekran Görüntüleri
 
 <p align="center">
-  <img src="ss/1.png" width="45%" />
-  <img src="ss/2.png" width="45%" />
+  <img src="ss/1.png" width="30%" />
+  <img src="ss/2.png" width="30%" />
 </p>
 
 ## ✨ Öne Çıkan Özellikler

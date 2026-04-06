@@ -7,7 +7,6 @@ class CustomTextField extends StatelessWidget {
   final IconData icon;
   final bool isPassword;
   final bool? isObscure;
-  final FocusNode? focusNode;
   final VoidCallback? onToggleObscure;
   final String? Function(String?)? validator;
   final TextInputType? keyboardType;
@@ -19,7 +18,7 @@ class CustomTextField extends StatelessWidget {
     required this.icon,
     this.isPassword = false,
     this.isObscure,
-    this.focusNode,
+
     this.onToggleObscure,
     this.validator,
     this.keyboardType,
@@ -30,7 +29,7 @@ class CustomTextField extends StatelessWidget {
     return TextFormField(
       keyboardType: keyboardType,
       controller: controller,
-      focusNode: focusNode,
+
       obscureText: isPassword ? (isObscure ?? true) : false,
       validator: validator,
       style: const TextStyle(fontSize: 16),

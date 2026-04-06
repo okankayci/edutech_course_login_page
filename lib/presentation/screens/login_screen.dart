@@ -24,7 +24,7 @@ class _LoginScreenState extends State<LoginScreen> {
   bool _isObscure = true;
   bool _isLoggedIn = false;
   String _welcomeEmail = '';
-  final _passwordFocusNode = FocusNode();
+
 
   void _handleLogin() {
     FocusManager.instance.primaryFocus?.unfocus();
@@ -44,7 +44,6 @@ class _LoginScreenState extends State<LoginScreen> {
   void dispose() {
     _emailController.dispose();
     _passwordController.dispose();
-    _passwordFocusNode.dispose();
     super.dispose();
   }
 
@@ -111,7 +110,7 @@ class _LoginScreenState extends State<LoginScreen> {
                               CustomTextField(
                                 keyboardType: TextInputType.visiblePassword,
                                 controller: _passwordController,
-                                focusNode: _passwordFocusNode,
+
                                 hint: 'Şifre',
                                 icon: Icons.lock_outline_rounded,
                                 isPassword: true,
